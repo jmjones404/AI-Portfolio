@@ -366,7 +366,7 @@ table.trials { width: 100%; border-collapse: collapse; font-size: 14.5px; min-wi
 
         <h1>I build AI tools for legal work, <span class="mark">then I check their work.</span></h1>
 
-        <p class="lede">I'm a law student headed for <b>labor and employment</b> or <b>intellectual property</b> practice, at a firm or a sports organization. This semester I built three working AI projects, tested each one against a written standard, and kept a record of what held up and what didn't.</p>
+        <p class="lede">I'm a law student headed for <b>labor and employment</b> or <b>intellectual property</b> practice, at a firm or a sports organization. This semester I built three working AI projects, tested each one, and kept a record of the results.</p>
 
         <div class="focus" aria-label="Areas of focus">
           <span class="chip accent">Labor &amp; Employment</span>
@@ -588,8 +588,8 @@ table.trials { width: 100%; border-collapse: collapse; font-size: 14.5px; min-wi
                     <tr><td class="n">02</td><td class="rule">FRE 703</td><td>Deliberate mistake: treating reliance as admitting the reports themselves</td><td><span class="pill ok">✓ Expected</span></td></tr>
                     <tr><td class="n">03</td><td class="rule">FRE 104(b)</td><td>Correct answer: judge screens for sufficiency</td><td><span class="pill ok">✓ Expected</span></td></tr>
                     <tr><td class="n">04</td><td class="rule">FRE 104(b)</td><td>Deliberate mistake: judge deciding the underlying factual dispute</td><td><span class="pill ok">✓ Expected</span></td></tr>
-                    <tr><td class="n">05</td><td class="rule">FRE 703</td><td>Revised engineer question, correct answer</td><td><span class="pill ok">✓ Expected</span></td></tr>
-                    <tr><td class="n">06</td><td class="rule">FRE 703</td><td>Revised engineer question, deliberate mistake</td><td><span class="pill ok">✓ Expected</span></td></tr>
+                    <tr><td class="n">05</td><td class="rule">FRE 703</td><td>Engineer question, correct answer</td><td><span class="pill ok">✓ Expected</span></td></tr>
+                    <tr><td class="n">06</td><td class="rule">FRE 703</td><td>Engineer question, deliberate mistake</td><td><span class="pill ok">✓ Expected</span></td></tr>
                   </tbody>
                 </table>
               </div>
@@ -641,14 +641,13 @@ table.trials { width: 100%; border-collapse: collapse; font-size: 14.5px; min-wi
                 </div>
                 <div class="arrow" aria-hidden="true">→</div>
                 <div class="pane">
-                  <span class="label">What the app produced</span>
-                  <div class="out-row"><span>Type</span><span>Planner entry <span class="pill ok">✓</span></span></div>
-                  <div class="out-row"><span>Title</span><span>Meet with professor <span class="pill ok">✓</span></span></div>
-                  <div class="out-row"><span>Date</span><span><span class="strike">Today</span> <span class="pill miss">✕ Should be Thu</span></span></div>
+                  <span class="label">Meeting date</span>
+                  <div class="out-row"><span>First version</span><span><span class="strike">Today</span> <span class="pill miss">✕ Should be Thu</span></span></div>
+                  <div class="out-row"><span>After the fix</span><span>Thursday <span class="pill ok">✓ Fixed</span></span></div>
                 </div>
               </div>
             </div>
-            <div class="record-foot">It understood <em>what</em> I meant but got the details wrong. I redirected Codex to improve date recognition, list-item extraction and scheduling suggestions, and to handle conversational language without hand-coding hundreds of words. <span class="pill pend">Retesting in progress</span></div>
+            <div class="record-foot">It understood <em>what</em> I meant but got the details wrong. I redirected Codex to improve date recognition, list-item extraction and scheduling suggestions, and to handle conversational language without hand-coding hundreds of words. <b>The date error is now fixed.</b> The app recognizes dates, including abbreviations like "Th" and "Thurs."</div>
           </div>
 
           <div class="facts">
