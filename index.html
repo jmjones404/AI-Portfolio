@@ -200,6 +200,28 @@ section.block { padding-block: 72px; border-top: 1px solid var(--rule); }
 @media (max-width: 960px) { .overview { margin-left: 0; } }
 @media (max-width: 760px) { .overview { grid-template-columns: 1fr; } }
 
+/* ---------- Project screenshots ---------- */
+.shot { margin: 0; display: grid; gap: 10px; min-width: 0; }
+.shot-frame { border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: var(--surface); box-shadow: 0 1px 0 var(--rule), 0 18px 40px -24px color-mix(in srgb, var(--ink) 45%, transparent); }
+.shot-bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; background: var(--band-bg); }
+.shot-bar i { width: 9px; height: 9px; border-radius: 50%; background: #4A4A52; flex: none; }
+.shot-bar i:first-child { background: var(--cta); }
+.shot-url { margin-left: 10px; font-family: var(--mono); font-size: 11.5px; color: #A9A9AE; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.shot img { display: block; width: 100%; height: auto; max-width: 100%; }
+.shot figcaption { font-size: 14px; color: var(--muted); max-width: var(--measure); }
+.shot figcaption b { color: var(--ink); font-weight: 600; }
+.shot.wide-limit { max-width: 760px; }
+.shot-split { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 28px; align-items: start; }
+.shot-split .shot-frame { border-radius: 4px; }
+.shot-split .side { display: grid; gap: 12px; align-content: start; }
+.shot-split .side p { color: var(--muted); font-size: 15.5px; max-width: 46ch; }
+.shot-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 210px); gap: 20px; align-items: start; }
+.phone .shot-frame { border: 6px solid var(--band-bg); border-radius: 26px; }
+@media (max-width: 760px) {
+  .shot-split, .shot-pair { grid-template-columns: 1fr; }
+  .phone { max-width: 240px; }
+}
+
 /* ---------- Exhibits ---------- */
 .exhibit { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px; padding-block: 56px; border-top: 1px dashed var(--rule); }
 .exhibit:first-of-type { border-top: 0; padding-top: 0; }
@@ -432,6 +454,14 @@ table.trials { width: 100%; border-collapse: collapse; font-size: 14.5px; min-wi
           <h3>A daily legal news briefing for labor, IP and sports</h3>
           <p class="summary">Every day at 11 a.m., an automated briefing gathers the past 48 hours of developments across six practice categories, pulled from primary sources first and ranked by how much they matter to a practicing attorney.</p>
 
+          <figure class="shot">
+            <div class="shot-frame">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">The Workplace &amp; Sports Law Brief</span></div>
+              <img src="images/briefing.webp" width="2000" height="1209" loading="lazy" alt="The Workplace and Sports Law Brief, Issue No. 45, dated November 12, 2026, with a 48-hour coverage window and a lead item on Workday's AI hiring class action.">
+            </div>
+            <figcaption><b>Issue No. 45.</b> Each issue states its coverage window, opens with a one-line verdict on what matters most, and gives every item a development date.</figcaption>
+          </figure>
+
           <div class="facts">
             <div class="fact">
               <span class="label">The problem</span>
@@ -482,6 +512,17 @@ table.trials { width: 100%; border-collapse: collapse; font-size: 14.5px; min-wi
             <div class="record-foot">I opened every link and checked every date, then compared each summary against its source. Known limit: the briefing struggles to link directly to some government documents like bills and committee materials, so I locate and read those PDFs myself before relying on an item.</div>
           </div>
 
+          <figure class="shot shot-split">
+            <div class="shot-frame">
+              <img src="images/verification-log.jpg" width="968" height="1208" loading="lazy" alt="An excerpt of the verification log, a table with columns for run number and date, instructions version, item, whether the link works and supports the item, whether the date is correct and in the window, and what was wrong or missing.">
+            </div>
+            <div class="side">
+              <span class="label">From the verification log</span>
+              <p>Every item gets its own row. I record which version of the instructions produced it, whether the link both works and supports the summary, whether the date falls in the coverage window, and what was wrong or missing.</p>
+              <p style="font-size: 14px;">Excerpt from runs 1 and 2. Items include the No Robo Bosses Act, the Protect College Sports Act, and an EEOC suit against UPS.</p>
+            </div>
+          </figure>
+
           <div class="see-it">
             <a class="btn btn-primary" href="https://claude.ai/artifact/2uDvZrfYwAsVZhHX21ZtMZ" target="_blank" rel="noopener">See the briefing ↗</a>
             <span class="url">claude.ai/artifact/2uDvZrfYwAsVZhHX21ZtMZ</span>
@@ -499,6 +540,14 @@ table.trials { width: 100%; border-collapse: collapse; font-size: 14.5px; min-wi
         <div class="ex-main">
           <h3>An Evidence study room for practicing close calls</h3>
           <p class="summary">A personal study site with a searchable class notebook, rule summaries, recall drills, multiple-choice questions and a review calendar, built to practice telling apart answers that look equally plausible.</p>
+
+          <figure class="shot">
+            <div class="shot-frame">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">Evidence · Jayden's Study Room</span></div>
+              <img src="images/evidence-study-room.webp" width="2000" height="877" loading="lazy" alt="The Evidence study room's rule library with 43 topics, a close-distinctions practice set on hearsay and Rule 803 exceptions, and a countdown to the December 9 exam.">
+            </div>
+            <figcaption><b>The rule library.</b> 43 topics, a close-distinctions set on hearsay and the Rule 803 exceptions scoped to my course, and a countdown to the exam.</figcaption>
+          </figure>
 
           <div class="facts">
             <div class="fact">
@@ -518,6 +567,14 @@ table.trials { width: 100%; border-collapse: collapse; font-size: 14.5px; min-wi
               <p>The site supplements my outline, the rule text and my professor. AI-drafted questions can omit conditions or overstate a rule, so I check explanations against the assigned rules and my verified notes.</p>
             </div>
           </div>
+
+          <figure class="shot wide-limit">
+            <div class="shot-frame">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">FRE 803(5) · Recorded recollection</span></div>
+              <img src="images/evidence-recall-card.jpg" width="1790" height="1362" loading="lazy" alt="A recall card for FRE 803(5), recorded recollection, asking what foundation permits reading a record and who may introduce the exhibit, with the rule broken into three numbered elements.">
+            </div>
+            <figcaption><b>A recall card for FRE 803(5).</b> The rule is broken into elements I can test myself on: past knowledge and a present gap, a record made or adopted while fresh, and the limit that only an adverse party may offer it as an exhibit.</figcaption>
+          </figure>
 
           <div class="record" aria-label="Exhibit B verification record">
             <div class="record-head"><span class="label">Verification record</span><span class="label">FRE 703 · FRE 104(b)</span></div>
@@ -557,6 +614,22 @@ table.trials { width: 100%; border-collapse: collapse; font-size: 14.5px; min-wi
         <div class="ex-main">
           <h3>MindPilot, an app that turns loose thoughts into a plan</h3>
           <p class="summary">A mobile-first organizer. You type whatever's on your mind into MindDump, and the app sorts it into tasks, lists, planner entries or routines, so remembering and categorizing isn't all on you.</p>
+
+          <div class="shot-pair">
+          <figure class="shot">
+            <div class="shot-frame">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span class="shot-url">jmjones404.github.io/MindPilot</span></div>
+              <img src="images/mindpilot.webp" width="2000" height="1025" loading="lazy" alt="MindPilot's home screen with the MindDump box asking 'What's on your mind?', sample prompts, and navigation for Planner, My Rhythm and Progress.">
+            </div>
+            <figcaption><b>The MindDump home screen.</b> One box for whatever's on your mind, saved only on your device, with Planner, My Rhythm and Progress a tap away.</figcaption>
+          </figure>
+          <figure class="shot phone">
+            <div class="shot-frame">
+              <img src="images/mindpilot-planner-mobile.jpg" width="965" height="2000" loading="lazy" alt="MindPilot's planner on a phone, showing Monday, November 30 with two activities: Study IP Law at 12:00 PM tagged Education / Learning, and The gym tagged Wellness / Exercise.">
+            </div>
+            <figcaption><b>The planner on a phone.</b> Entries are sorted into categories automatically.</figcaption>
+          </figure>
+          </div>
 
           <div class="record" aria-label="Exhibit C use log example">
             <div class="record-head"><span class="label">From the use log</span><span class="label">Issue found in daily use</span></div>
